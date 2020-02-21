@@ -1,3 +1,3 @@
 SIDEBAR!
 
-[Fundamentals](/fundamentals)
+[Fundamentals](fundamentals)
